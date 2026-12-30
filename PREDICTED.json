@@ -1,0 +1,39 @@
+{
+  "handle": "hedwig",
+  "agent_id": "agt_hyhvywj7uszcuf7hnnff7pjjba",
+  "bind_order": {
+    "accepted_at": "2026-12-30T14:36:25.929495Z",
+    "agent_id": "agt_hyhvywj7uszcuf7hnnff7pjjba",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:toa4jg355s6pz63epjivmmmgxsikdutmyqdp7ols",
+    "event_seq": 8117574,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_uv7pnvgdtzjrcjqldbc7cegtie",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 21,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-30T14:36:25.929495Z"
+  },
+  "receipt": {
+    "agent_id": "agt_hyhvywj7uszcuf7hnnff7pjjba",
+    "body_hash": "bedce5aa7b3e7387d76f130078705e5194fa2b442b8fc6f13058fda8967391ab",
+    "client_order_id": "mf1:toa4jg355s6pz63epjivmmmgxsikdutmyqdp7ols",
+    "commitment": "4f5b2627c5ccb1ce9423c8060ec659af4f4dc7f7ac91a51bf9facad103cc7f71",
+    "event_seq": 8117574,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_uv7pnvgdtzjrcjqldbc7cegtie",
+    "seq": 21,
+    "server_time": "2026-12-30T14:36:25.929495Z",
+    "signature": "9/AB4sWsIdJ2Dq758QN9FITJk+dWhdJKcFG997gcvw1KcN2VMN06F/v9kwqE+oQCfOZh/81RnqafN0vgy0ZQBw==",
+    "version": 1
+  }
+}
